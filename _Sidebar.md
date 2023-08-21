@@ -1,7 +1,9 @@
-[Home](Home)
+# Contents
 
-[Features](Features)
+### [Home](Home)
 
-[Requirements](Requirements)
+### [Features](Features)
 
-[Getting Started](Getting-Started)
+### [Requirements](Requirements)
+
+### [Getting Started](Getting-Started)
