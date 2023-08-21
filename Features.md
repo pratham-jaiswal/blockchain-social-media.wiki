@@ -1,5 +1,5 @@
 # Blockchain Approach to Decentralize Social Media - Engager
-# Features
+## Features
 **1. User Authentication**
 - Users can log in using Auth0 authentication.
 - User account information, balance, earned and tipped amounts are displayed in the navbar.
